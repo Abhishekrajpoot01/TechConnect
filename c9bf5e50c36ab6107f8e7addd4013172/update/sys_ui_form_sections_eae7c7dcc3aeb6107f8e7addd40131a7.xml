@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="eae7c7dcc3aeb6107f8e7addd40131a7" sys_domain="global" table="x_1797136_techconn_device_request" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-16 08:50:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>eae7c7dcc3aeb6107f8e7addd40131ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1797136_techconn_device_request" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">eae7c7dcc3aeb6107f8e7addd40131a7</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-16 08:50:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-16 08:50:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>22e7c7dcc3aeb6107f8e7addd40131ae</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1797136_techconn_device_request" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">eae7c7dcc3aeb6107f8e7addd40131a7</sys_ui_form>
+            <sys_ui_section caption="Device Details" display_value="Device Details" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">2ae7c7dcc3aeb6107f8e7addd40131a5</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-16 08:50:01</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-16 08:51:25</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>fe38c310c3eeb6107f8e7addd401318d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1797136_techconn_device_request" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">eae7c7dcc3aeb6107f8e7addd40131a7</sys_ui_form>
+            <sys_ui_section caption="Delivery Details" display_value="Delivery Details" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">7e38c310c3eeb6107f8e7addd4013130</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-16 08:51:25</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1797136_techconn_device_request</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-16 08:50:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>eae7c7dcc3aeb6107f8e7addd40131a7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1797136_techconn_device_request</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="TechConnect" source="x_1797136_techconn">c9bf5e50c36ab6107f8e7addd4013172</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TechConnect">c9bf5e50c36ab6107f8e7addd4013172</sys_scope>
+            <sys_update_name>sys_ui_form_sections_eae7c7dcc3aeb6107f8e7addd40131a7</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-16 08:50:01</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

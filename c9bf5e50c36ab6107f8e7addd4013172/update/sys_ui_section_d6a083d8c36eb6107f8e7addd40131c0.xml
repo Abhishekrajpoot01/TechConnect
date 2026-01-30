@@ -4,13 +4,13 @@
             <element>number</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>5b744b18c3aeb6107f8e7addd4013126</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>ea00daf4c3beba107f8e7addd4013132</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -18,13 +18,13 @@
             <element>u_device_name</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>17744b18c3aeb6107f8e7addd4013127</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>ee00daf4c3beba107f8e7addd4013133</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -32,13 +32,13 @@
             <element>u_requester_name</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>df744b18c3aeb6107f8e7addd4013127</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>aa00daf4c3beba107f8e7addd4013134</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -46,13 +46,13 @@
             <element>company</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>9b744b18c3aeb6107f8e7addd4013128</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>6600daf4c3beba107f8e7addd4013135</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -60,13 +60,13 @@
             <element>.split</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>57744b18c3aeb6107f8e7addd4013129</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>2200daf4c3beba107f8e7addd4013136</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type>.split</type>
         </sys_ui_element>
@@ -74,27 +74,27 @@
             <element>u_quantity</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>13744b18c3aeb6107f8e7addd401312a</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>ea00daf4c3beba107f8e7addd4013136</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>state</element>
+            <element>u_state</element>
             <position>6</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>db744b18c3aeb6107f8e7addd401312a</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>a600daf4c3beba107f8e7addd4013137</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
@@ -102,41 +102,69 @@
             <element>u_delivery_date</element>
             <position>7</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>97744b18c3aeb6107f8e7addd401312b</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>7200daf4c3beba107f8e7addd4013138</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>total_cost</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>3e00daf4c3beba107f8e7addd4013138</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reminder_for_pickup</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>f600daf4c3beba107f8e7addd4013139</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>.end_split</element>
-            <position>8</position>
+            <position>10</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>53744b18c3aeb6107f8e7addd401312c</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>b200daf4c3beba107f8e7addd401313a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type>.end_split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
             <element>description</element>
-            <position>9</position>
+            <position>11</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-01-16 08:35:03</sys_created_on>
-            <sys_id>1f744b18c3aeb6107f8e7addd401312c</sys_id>
+            <sys_created_on>2026-01-30 04:18:35</sys_created_on>
+            <sys_id>7e00daf4c3beba107f8e7addd401313a</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_1797136_techconn_device_request" sys_domain="global" view="Default view">d6a083d8c36eb6107f8e7addd40131c0</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-01-16 08:35:03</sys_updated_on>
+            <sys_updated_on>2026-01-30 04:18:35</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
